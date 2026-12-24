@@ -1,0 +1,6 @@
+{
+  "name": "ShitVirtualize Bot Download",
+  "description": "Download portal for the ShitVirtualize Discord Lua/Luau deobfuscator and constants dumper bot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
